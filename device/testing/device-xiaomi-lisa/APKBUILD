@@ -20,12 +20,15 @@ depends="
 	firmware-xiaomi-lisa-wpss
 	firmware-qcom-adreno-a660
 	linux-firmware-qca
+	linux-firmware-ath11k
 	linux-postmarketos-qcom-sc7280
 	make-dynpart-mappings
 	mkbootimg
 	postmarketos-base
-	soc-qcom-sc7280
-	soc-qcom-sc7280-qbootctl
+  soc-qcom
+  soc-qcom-modem
+  soc-qcom-pd-mapper
+  soc-qcom-qbootctl
 "
 makedepends="devicepkg-dev"
 source="
