@@ -1,0 +1,3 @@
+#!/bin/sh
+
+systemctl enable --now powkiddy-x55-mapper.service

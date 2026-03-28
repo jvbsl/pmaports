@@ -1,0 +1,16 @@
+[Unit]
+Description=powkiddy-x55-mapper
+After=systemd-udev-settle.service
+Requires=systemd-udev-settle.service
+
+[Service]
+Type=simple
+ExecStartPre=/bin/sh -c 'if [ ! -e /dev/uinput ]; then /usr/bin/modprobe -q uinput || { echo "uinput module required"; exit 1; } fi'
+ExecStart=/usr/bin/x55-mapper
+PIDFile=/var/run/x55-mapper.pid
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=powkiddy-x55-mapper
+
+[Install]
+WantedBy=multi-user.target
