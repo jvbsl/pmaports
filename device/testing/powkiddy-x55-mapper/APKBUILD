@@ -1,7 +1,7 @@
 maintainer=""
 pkgname=powkiddy-x55-mapper
 pkgver=1.0.1
-pkgrel=3
+pkgrel=4
 pkgdesc="Powkiddy X55 gamepad joiner/mapper"
 url="https://github.com/vognev/x55-mapper"
 arch="aarch64"
@@ -32,19 +32,21 @@ package() {
 }
 
 openrc() {
-	default_openrc
 	install_if="$pkgname=$pkgver-r$pkgrel openrc"
 	install -Dm755 "$builddir"/contrib/postmarketos/powkiddy-x55-mapper.initd \
 		"$pkgdir"/etc/init.d/powkiddy-x55-mapper
 	install="$subpkgname.post-install $subpkgname.pre-deinstall"
+
+	default_openrc
 }
 
 systemd() {
-	default_systemd
 	install_if="$pkgname=$pkgver-r$pkgrel systemd"
 	install -Dm644 "${srcdir}"/powkiddy-x55-mapper.service \
 		"$pkgdir"/usr/lib/systemd/system/powkiddy-x55-mapper.service
 	install="$subpkgname.post-install $subpkgname.pre-deinstall"
+	
+	default_systemd
 }
 udev() {
 	pkgdesc="$pkgdesc (udev rules)"
