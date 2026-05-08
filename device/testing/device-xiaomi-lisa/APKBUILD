@@ -4,7 +4,7 @@
 pkgname=device-xiaomi-lisa
 pkgdesc="Xiaomi 11 Lite 5G NE / 11 LE"
 pkgver=1
-pkgrel=2
+pkgrel=4
 url="https://postmarketos.org"
 license="MIT"
 arch="aarch64"
@@ -24,7 +24,9 @@ depends="
 	linux-postmarketos-qcom-sc7280
 	make-dynpart-mappings
 	mkbootimg
+	android-tools
 	postmarketos-base
+	systemd-boot
   soc-qcom
   soc-qcom-modem
   soc-qcom-pd-mapper
@@ -45,6 +47,6 @@ package() {
 }
 
 sha512sums="
-21e81ef32994068f6718ab298c27c1ab5808260b3c54f2bcd3a63faab772ea602d8473de98e741dfbda70d4853cb2456de2f145213dd5a320a56e68d47354ddd  deviceinfo
+60b5693fb75684473fbedc6af06995deb403cc6fa34feff94b01d2520f70c90aed19a414fb9c23f94b07658d762789e34fa5739cf09b877fb949ba08a50bb452  deviceinfo
 ffa8d4f3c13f80b9910c313770e8dc6b3ceab7ad74ed5232335a272c78b1b43e2dc200ee516d7d662c1610771c4cd8a046bb52702173dc2a551831a068def4f0  modules-initfs
 "
