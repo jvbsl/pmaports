@@ -4,7 +4,7 @@
 pkgname=device-xiaomi-lisa
 pkgdesc="Xiaomi 11 Lite 5G NE / 11 LE"
 pkgver=1
-pkgrel=4
+pkgrel=5
 url="https://postmarketos.org"
 license="MIT"
 arch="aarch64"
@@ -29,7 +29,6 @@ depends="
 	systemd-boot
   soc-qcom
   soc-qcom-modem
-  soc-qcom-pd-mapper
   soc-qcom-qbootctl
 "
 makedepends="devicepkg-dev"
@@ -47,6 +46,6 @@ package() {
 }
 
 sha512sums="
-12041f6ade8816f613f197809996d0ae4c84f3896a986ae5a9908d61e57d8cba53cc87500c642092ab7e6a5782cc9a26b227d998e8a8d92eaeb5e6efca61cc99  deviceinfo
+b75cc73fccaac8c1291246118183b00816bbb61330786ea428cdb390261d0eb383847e183c482f543519b1daa030175a1b303e938d4525074beaf4d9b64d930e  deviceinfo
 ffa8d4f3c13f80b9910c313770e8dc6b3ceab7ad74ed5232335a272c78b1b43e2dc200ee516d7d662c1610771c4cd8a046bb52702173dc2a551831a068def4f0  modules-initfs
 "
